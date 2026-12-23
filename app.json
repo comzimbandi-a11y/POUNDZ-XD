@@ -1,0 +1,55 @@
+{
+  "name": "POUNDZ-XD",
+  "description": "POUNDZ-XD v1, your friendly assistant! Fastest WhatsApp Bot in Zim.",
+  "logo": "https://i.ibb.co/nqsRcKDB/Xploader4.jpg",
+  "keywords": ["whatsapp", "bot", "poundz-xd", "poundz"],
+  "repository": "https://github.com/comzimbandi-a11y/POUNDZ-XMD",
+  "stack": "heroku-24",
+  "addons": [],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "env": {
+    "SESSION_ID": {
+      "description": "Must begin with 'POUNDZ-XD:~'. Get it from the pairing site.",
+      "value": "",
+      "required": true
+    },
+    "OWNER_NUMBER": {
+      "description": "Owner WhatsApp number with country code",
+      "value": "263776196948",
+      "required": false
+    },
+    "PHONE_NUMBER": {
+      "description": "Number to pair, with country code, example 263776196948",
+      "value": "263776196948",
+      "required": false
+    },
+    "PREFIX": {
+      "description": "Bot prefix",
+      "value": ".",
+      "required": false
+    },
+    "BOT_NAME": {
+      "description": "Bot name",
+      "value": "POUNDZ-XD",
+      "required": false
+    },
+    "MODE": {
+      "description": "public or private",
+      "value": "public",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-activestorage-preview"
+    },
+    {
+      "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git"
+    }
+  ]
+}
